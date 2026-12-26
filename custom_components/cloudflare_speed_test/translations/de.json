@@ -1,0 +1,236 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Cloudflare Speed Test ist bereits konfiguriert."
+    },
+    "step": {
+      "user": {
+        "title": "Cloudflare Speed Test einrichten",
+        "data": {
+          "speed_test_interval": "Intervall zwischen den Tests (Minuten)",
+          "connection_timeout": "Zeitlimit für den Verbindungsaufbau (Sekunden)",
+          "read_timeout": "Zeitlimit für die Übertragung (Sekunden)",
+          "tests": "Auszuführende Tests"
+        }
+      }
+    },
+    "error": {
+      "select_at_least_one_test": "Wähle mindestens einen Test aus."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "speed_test_interval": "Intervall zwischen den Tests (Minuten)",
+          "connection_timeout": "Zeitlimit für den Verbindungsaufbau (Sekunden)",
+          "read_timeout": "Zeitlimit für die Übertragung (Sekunden)",
+          "tests": "Auszuführende Tests"
+        }
+      }
+    },
+    "error": {
+      "select_at_least_one_test": "Wähle mindestens einen Test aus."
+    }
+  },
+  "selector": {
+    "tests": {
+      "options": {
+        "latency": "Latenz und Jitter",
+        "download_100kb": "Download 100 kB",
+        "download_1mb": "Download 1 MB",
+        "download_10mb": "Download 10 MB",
+        "download_25mb": "Download 25 MB",
+        "upload_100kb": "Upload 100 kB",
+        "upload_1mb": "Upload 1 MB",
+        "upload_10mb": "Upload 10 MB"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ip": {
+        "name": "IP-Adresse",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "isp": {
+        "name": "Internetanbieter",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "latency": {
+        "name": "Latenz",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "100kb_down": {
+        "name": "Download 100 kB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "100kb_up": {
+        "name": "Upload 100 kB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "1mb_down": {
+        "name": "Download 1 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "1mb_up": {
+        "name": "Upload 1 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "10mb_down": {
+        "name": "Download 10 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "10mb_up": {
+        "name": "Upload 10 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "25mb_down": {
+        "name": "Download 25 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "90th_percentile_down": {
+        "name": "Download 90. Perzentil",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      },
+      "90th_percentile_up": {
+        "name": "Upload 90. Perzentil",
+        "state_attributes": {
+          "server_city": {
+            "name": "Serverstadt"
+          },
+          "server_region": {
+            "name": "Serverregion"
+          },
+          "server_code": {
+            "name": "Servercode"
+          }
+        }
+      }
+    }
+  }
+}
