@@ -1,0 +1,236 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "O Cloudflare Speed Test já está configurado."
+    },
+    "step": {
+      "user": {
+        "title": "Configuração do Cloudflare Speed Test",
+        "data": {
+          "speed_test_interval": "Intervalo entre testes de velocidade (minutos)",
+          "connection_timeout": "Tempo limite de ligação (segundos)",
+          "read_timeout": "Tempo limite de leitura (segundos)",
+          "tests": "Testes a executar"
+        }
+      }
+    },
+    "error": {
+      "select_at_least_one_test": "Seleciona pelo menos um teste."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "speed_test_interval": "Intervalo entre testes de velocidade (minutos)",
+          "connection_timeout": "Tempo limite de ligação (segundos)",
+          "read_timeout": "Tempo limite de leitura (segundos)",
+          "tests": "Testes a executar"
+        }
+      }
+    },
+    "error": {
+      "select_at_least_one_test": "Seleciona pelo menos um teste."
+    }
+  },
+  "selector": {
+    "tests": {
+      "options": {
+        "latency": "Latência e jitter",
+        "download_100kb": "Transferência de 100 kB",
+        "download_1mb": "Transferência de 1 MB",
+        "download_10mb": "Transferência de 10 MB",
+        "download_25mb": "Transferência de 25 MB",
+        "upload_100kb": "Envio de 100 kB",
+        "upload_1mb": "Envio de 1 MB",
+        "upload_10mb": "Envio de 10 MB"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ip": {
+        "name": "Endereço IP",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "isp": {
+        "name": "Fornecedor de internet",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "latency": {
+        "name": "Latência",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "100kb_down": {
+        "name": "Transferência 100 kB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "100kb_up": {
+        "name": "Envio 100 kB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "1mb_down": {
+        "name": "Transferência 1 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "1mb_up": {
+        "name": "Envio 1 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "10mb_down": {
+        "name": "Transferência 10 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "10mb_up": {
+        "name": "Envio 10 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "25mb_down": {
+        "name": "Transferência 25 MB",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "90th_percentile_down": {
+        "name": "Percentil 90 de transferência",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      },
+      "90th_percentile_up": {
+        "name": "Percentil 90 de envio",
+        "state_attributes": {
+          "server_city": {
+            "name": "Cidade do servidor"
+          },
+          "server_region": {
+            "name": "Região do servidor"
+          },
+          "server_code": {
+            "name": "Código do servidor"
+          }
+        }
+      }
+    }
+  }
+}
